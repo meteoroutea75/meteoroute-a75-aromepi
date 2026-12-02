@@ -1,0 +1,53 @@
+
+name: AROME PI Meteo Route A75
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aromepi-a75
+  cancel-in-progress: false
+
+jobs:
+  actualisation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+
+    steps:
+      - name: Recuperation du depot
+        uses: actions/checkout@v4
+
+      - name: Installation de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installation des dependances
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests rasterio numpy
+
+      - name: Recuperation des donnees AROME PI
+        env:
+          METEOFRANCE_AROMEPI: ${{ secrets.METEOFRANCE_AROMEPI }}
+        run: |
+          python arome.py
+
+      - name: Publication du fichier JSON
+        run: |
+          git config user.name "Meteo Route A75"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add aromepi/index.json
+
+          if git diff --cached --quiet; then
+            echo "Aucune modification"
+          else
+            git commit -m "Actualisation automatique AROME PI"
+            git push
+          fi
