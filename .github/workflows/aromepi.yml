@@ -3,7 +3,7 @@ name: AROME PI Meteo Route A75
 
 on:
   schedule:
-- cron: '*/15 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
