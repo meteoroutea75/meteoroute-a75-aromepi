@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: aromepi-a75
@@ -38,7 +40,7 @@ jobs:
         run: |
           python arome.py
 
-      - name: Publication du fichier JSON
+      - name: Enregistrement du fichier JSON
         run: |
           git config user.name "Meteo Route A75"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -51,3 +53,30 @@ jobs:
             git commit -m "Actualisation automatique AROME PI"
             git push
           fi
+
+      - name: Preparation de GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparation des fichiers publics
+        run: |
+          mkdir -p public/aromepi
+          cp aromepi/index.json public/aromepi/index.json
+          touch public/.nojekyll
+
+      - name: Envoi des fichiers publics
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  publication:
+    needs: actualisation
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploiement GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
