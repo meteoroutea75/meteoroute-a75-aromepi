@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-03T22:47:53Z",
+  "actualisation": "2026-12-03T23:01:38Z",
   "run": "2026-12-03T22:00:00Z",
-  "echeance": "2026-12-03T22:45:00Z",
+  "echeance": "2026-12-03T23:00:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -75,7 +75,7 @@
       "latitude": 44.69,
       "longitude": 3.25,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 0.0,
+      "nebulosite_basse": 0.5,
       "visibilite": 19999.99
     },
     "le_buisson": {
@@ -124,15 +124,15 @@
       "latitude": 44.008,
       "longitude": 3.159,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 1.0,
-      "visibilite": 19999.99
+      "nebulosite_basse": 3.5,
+      "visibilite": 9236.49
     },
     "le_caylar": {
       "latitude": 43.864,
       "longitude": 3.318,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 21.0,
-      "visibilite": 255.49
+      "nebulosite_basse": 27.0,
+      "visibilite": 245.99
     },
     "lodeve": {
       "latitude": 43.731,
@@ -152,14 +152,14 @@
       "latitude": 43.459,
       "longitude": 3.423,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 16.5,
+      "nebulosite_basse": 98.5,
       "visibilite": 19999.99
     },
     "beziers": {
       "latitude": 43.344,
       "longitude": 3.215,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 12.5,
+      "nebulosite_basse": 76.0,
       "visibilite": 19999.99
     }
   }
