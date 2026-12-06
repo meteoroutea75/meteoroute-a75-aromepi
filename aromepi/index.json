@@ -3,164 +3,164 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-06T06:46:26Z",
+  "actualisation": "2026-12-06T07:01:35Z",
   "run": "2026-12-06T06:00:00Z",
-  "echeance": "2026-12-06T06:45:00Z",
+  "echeance": "2026-12-06T07:00:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
       "latitude": 45.7772,
       "longitude": 3.087,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 100.0,
-      "visibilite": 4915.73
+      "nebulosite_basse": 99.5,
+      "visibilite": 7459.93
     },
     "le_crest": {
       "latitude": 45.686,
       "longitude": 3.128,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 100.0,
-      "visibilite": 1624.23
+      "nebulosite_basse": 98.5,
+      "visibilite": 907.43
     },
     "coudes": {
       "latitude": 45.615,
       "longitude": 3.207,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 781.73
+      "visibilite": 881.93
     },
     "issoire": {
       "latitude": 45.544,
       "longitude": 3.249,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "massiac": {
       "latitude": 45.252,
       "longitude": 3.197,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 273.73
+      "visibilite": 305.93
     },
     "col_fageole": {
       "latitude": 45.114,
       "longitude": 3.128,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 93.0,
-      "visibilite": 146.73
+      "nebulosite_basse": 21.0,
+      "visibilite": 196.93
     },
     "saint_flour": {
       "latitude": 45.033,
       "longitude": 3.095,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 7.0,
-      "visibilite": 528.23
+      "nebulosite_basse": 0.0,
+      "visibilite": 19999.93
     },
     "aire_lozere": {
       "latitude": 44.908,
       "longitude": 3.245,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 149.23
+      "visibilite": 203.93
     },
     "saint_chely": {
       "latitude": 44.803,
       "longitude": 3.275,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 97.5,
-      "visibilite": 62.23
+      "nebulosite_basse": 75.0,
+      "visibilite": 120.93
     },
     "col_issartets": {
       "latitude": 44.69,
       "longitude": 3.25,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 99.0,
-      "visibilite": 109.23
+      "nebulosite_basse": 21.5,
+      "visibilite": 120.93
     },
     "le_buisson": {
       "latitude": 44.65,
       "longitude": 3.205,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "marvejols": {
       "latitude": 44.553,
       "longitude": 3.291,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "la_canourgue": {
       "latitude": 44.432,
       "longitude": 3.215,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "severac": {
       "latitude": 44.321,
       "longitude": 3.071,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 99.0,
-      "visibilite": 141.23
+      "nebulosite_basse": 97.0,
+      "visibilite": 143.93
     },
     "col_engayresque": {
       "latitude": 44.22,
       "longitude": 3.065,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "millau": {
       "latitude": 44.1,
       "longitude": 3.078,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "la_cavalerie": {
       "latitude": 44.008,
       "longitude": 3.159,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 105.73
+      "visibilite": 104.43
     },
     "le_caylar": {
       "latitude": 43.864,
       "longitude": 3.318,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 137.73
+      "visibilite": 149.43
     },
     "lodeve": {
       "latitude": 43.731,
       "longitude": 3.32,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "clermont_herault": {
       "latitude": 43.627,
       "longitude": 3.431,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     },
     "pezenas": {
       "latitude": 43.459,
       "longitude": 3.423,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 37.0,
-      "visibilite": 485.23
+      "nebulosite_basse": 42.0,
+      "visibilite": 471.43
     },
     "beziers": {
       "latitude": 43.344,
       "longitude": 3.215,
       "type_precipitation": 0.0,
       "nebulosite_basse": 0.0,
-      "visibilite": 20000.23
+      "visibilite": 19999.93
     }
   }
 }
