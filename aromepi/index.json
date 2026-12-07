@@ -3,16 +3,16 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-07T10:01:41Z",
+  "actualisation": "2026-12-07T10:16:15Z",
   "run": "2026-12-07T09:00:00Z",
-  "echeance": "2026-12-07T10:00:00Z",
+  "echeance": "2026-12-07T10:15:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
       "latitude": 45.7772,
       "longitude": 3.087,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 92.0,
+      "nebulosite_basse": 89.5,
       "visibilite": 19999.9
     },
     "le_crest": {
@@ -26,14 +26,14 @@
       "latitude": 45.615,
       "longitude": 3.207,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 8.5,
+      "nebulosite_basse": 5.0,
       "visibilite": 19999.9
     },
     "issoire": {
       "latitude": 45.544,
       "longitude": 3.249,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 31.0,
+      "nebulosite_basse": 11.0,
       "visibilite": 19999.9
     },
     "massiac": {
@@ -103,21 +103,21 @@
       "latitude": 44.321,
       "longitude": 3.071,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 79.0,
-      "visibilite": 201.4
+      "nebulosite_basse": 45.5,
+      "visibilite": 511.4
     },
     "col_engayresque": {
       "latitude": 44.22,
       "longitude": 3.065,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 3.0,
-      "visibilite": 6300.9
+      "nebulosite_basse": 1.0,
+      "visibilite": 9349.9
     },
     "millau": {
       "latitude": 44.1,
       "longitude": 3.078,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 92.0,
+      "nebulosite_basse": 93.0,
       "visibilite": 19999.9
     },
     "la_cavalerie": {
@@ -152,8 +152,8 @@
       "latitude": 43.459,
       "longitude": 3.423,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 11.0,
-      "visibilite": 3469.4
+      "nebulosite_basse": 3.5,
+      "visibilite": 18289.9
     },
     "beziers": {
       "latitude": 43.344,
