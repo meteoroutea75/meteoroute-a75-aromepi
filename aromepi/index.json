@@ -3,23 +3,23 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-07T16:01:54Z",
+  "actualisation": "2026-12-07T16:16:26Z",
   "run": "2026-12-07T15:00:00Z",
-  "echeance": "2026-12-07T16:00:00Z",
+  "echeance": "2026-12-07T16:15:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
       "latitude": 45.7772,
       "longitude": 3.087,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 99.5,
+      "nebulosite_basse": 95.0,
       "visibilite": 19999.96
     },
     "le_crest": {
       "latitude": 45.686,
       "longitude": 3.128,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 30.5,
+      "nebulosite_basse": 43.0,
       "visibilite": 19999.96
     },
     "coudes": {
@@ -110,8 +110,8 @@
       "latitude": 44.22,
       "longitude": 3.065,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 7.0,
-      "visibilite": 4678.96
+      "nebulosite_basse": 1.5,
+      "visibilite": 4123.46
     },
     "millau": {
       "latitude": 44.1,
@@ -124,8 +124,8 @@
       "latitude": 44.008,
       "longitude": 3.159,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 13.5,
-      "visibilite": 1188.46
+      "nebulosite_basse": 14.5,
+      "visibilite": 970.96
     },
     "le_caylar": {
       "latitude": 43.864,
