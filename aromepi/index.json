@@ -3,7 +3,7 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-10T13:54:05Z",
+  "actualisation": "2026-12-10T14:01:54Z",
   "run": "2026-12-10T13:00:00Z",
   "echeance": "2026-12-10T14:00:00Z",
   "nombre_secteurs": 22,
