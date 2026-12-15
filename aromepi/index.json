@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-15T05:46:14Z",
+  "actualisation": "2026-12-15T06:01:52Z",
   "run": "2026-12-15T05:00:00Z",
-  "echeance": "2026-12-15T05:45:00Z",
+  "echeance": "2026-12-15T06:00:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -19,7 +19,7 @@
       "latitude": 45.686,
       "longitude": 3.128,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 99.0,
+      "nebulosite_basse": 100.0,
       "visibilite": 20000.09
     },
     "coudes": {
@@ -40,7 +40,7 @@
       "latitude": 45.252,
       "longitude": 3.197,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 99.0,
+      "nebulosite_basse": 100.0,
       "visibilite": 20000.09
     },
     "col_fageole": {
@@ -48,7 +48,7 @@
       "longitude": 3.128,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 128.59
+      "visibilite": 129.09
     },
     "saint_flour": {
       "latitude": 45.033,
@@ -62,20 +62,20 @@
       "longitude": 3.245,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 190.09
+      "visibilite": 189.09
     },
     "saint_chely": {
       "latitude": 44.803,
       "longitude": 3.275,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 282.59
+      "visibilite": 297.59
     },
     "col_issartets": {
       "latitude": 44.69,
       "longitude": 3.25,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 3.5,
+      "nebulosite_basse": 4.0,
       "visibilite": 20000.09
     },
     "le_buisson": {
@@ -118,7 +118,7 @@
       "longitude": 3.078,
       "type_precipitation": 0.0,
       "nebulosite_basse": 58.5,
-      "visibilite": 223.09
+      "visibilite": 211.59
     },
     "la_cavalerie": {
       "latitude": 44.008,
