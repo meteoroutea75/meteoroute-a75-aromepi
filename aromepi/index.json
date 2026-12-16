@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-16T14:16:17Z",
-  "run": "2026-12-16T13:00:00Z",
-  "echeance": "2026-12-16T14:15:00Z",
+  "actualisation": "2026-12-16T14:38:16Z",
+  "run": "2026-12-16T14:00:00Z",
+  "echeance": "2026-12-16T14:45:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -68,14 +68,14 @@
       "latitude": 44.803,
       "longitude": 3.275,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 3.0,
+      "nebulosite_basse": 0.5,
       "visibilite": 19999.9
     },
     "col_issartets": {
       "latitude": 44.69,
       "longitude": 3.25,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 57.0,
+      "nebulosite_basse": 95.0,
       "visibilite": 19999.9
     },
     "le_buisson": {
@@ -89,35 +89,35 @@
       "latitude": 44.553,
       "longitude": 3.291,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 96.0,
+      "nebulosite_basse": 100.0,
       "visibilite": 19999.9
     },
     "la_canourgue": {
       "latitude": 44.432,
       "longitude": 3.215,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 51.0,
+      "nebulosite_basse": 68.0,
       "visibilite": 19999.9
     },
     "severac": {
       "latitude": 44.321,
       "longitude": 3.071,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 0.5,
+      "nebulosite_basse": 0.0,
       "visibilite": 19999.9
     },
     "col_engayresque": {
       "latitude": 44.22,
       "longitude": 3.065,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 81.0,
+      "nebulosite_basse": 53.0,
       "visibilite": 19999.9
     },
     "millau": {
       "latitude": 44.1,
       "longitude": 3.078,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 76.5,
+      "nebulosite_basse": 100.0,
       "visibilite": 19999.9
     },
     "la_cavalerie": {
@@ -125,14 +125,14 @@
       "longitude": 3.159,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 1182.4
+      "visibilite": 732.4
     },
     "le_caylar": {
       "latitude": 43.864,
       "longitude": 3.318,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 230.9
+      "visibilite": 190.4
     },
     "lodeve": {
       "latitude": 43.731,
@@ -159,7 +159,7 @@
       "latitude": 43.344,
       "longitude": 3.215,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 10.0,
+      "nebulosite_basse": 24.5,
       "visibilite": 19999.9
     }
   }
