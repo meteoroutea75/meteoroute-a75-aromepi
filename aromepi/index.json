@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-17T17:05:43Z",
+  "actualisation": "2026-12-17T17:16:16Z",
   "run": "2026-12-17T16:00:00Z",
-  "echeance": "2026-12-17T17:00:00Z",
+  "echeance": "2026-12-17T17:15:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -26,7 +26,7 @@
       "latitude": 45.615,
       "longitude": 3.207,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 91.5,
+      "nebulosite_basse": 100.0,
       "visibilite": 19999.93
     },
     "issoire": {
@@ -48,7 +48,7 @@
       "longitude": 3.128,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 1700.93
+      "visibilite": 581.43
     },
     "saint_flour": {
       "latitude": 45.033,
@@ -60,7 +60,7 @@
     "aire_lozere": {
       "latitude": 44.908,
       "longitude": 3.245,
-      "type_precipitation": 1.0,
+      "type_precipitation": 11.0,
       "nebulosite_basse": 100.0,
       "visibilite": 19999.93
     },
@@ -74,72 +74,72 @@
     "col_issartets": {
       "latitude": 44.69,
       "longitude": 3.25,
-      "type_precipitation": 1.0,
+      "type_precipitation": 201.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 1345.93
+      "visibilite": 637.93
     },
     "le_buisson": {
       "latitude": 44.65,
       "longitude": 3.205,
-      "type_precipitation": 1.0,
+      "type_precipitation": 201.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 2976.43
+      "visibilite": 389.43
     },
     "marvejols": {
       "latitude": 44.553,
       "longitude": 3.291,
-      "type_precipitation": 201.0,
+      "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
       "visibilite": 19999.93
     },
     "la_canourgue": {
       "latitude": 44.432,
       "longitude": 3.215,
-      "type_precipitation": 0.0,
-      "nebulosite_basse": 97.0,
+      "type_precipitation": 201.0,
+      "nebulosite_basse": 100.0,
       "visibilite": 19999.93
     },
     "severac": {
       "latitude": 44.321,
       "longitude": 3.071,
-      "type_precipitation": 201.0,
-      "nebulosite_basse": 18.0,
+      "type_precipitation": 0.0,
+      "nebulosite_basse": 97.0,
       "visibilite": 19999.93
     },
     "col_engayresque": {
       "latitude": 44.22,
       "longitude": 3.065,
-      "type_precipitation": 0.0,
-      "nebulosite_basse": 68.0,
+      "type_precipitation": 201.0,
+      "nebulosite_basse": 100.0,
       "visibilite": 19999.93
     },
     "millau": {
       "latitude": 44.1,
       "longitude": 3.078,
-      "type_precipitation": 201.0,
-      "nebulosite_basse": 100.0,
+      "type_precipitation": 11.0,
+      "nebulosite_basse": 67.0,
       "visibilite": 19999.93
     },
     "la_cavalerie": {
       "latitude": 44.008,
       "longitude": 3.159,
-      "type_precipitation": 1.0,
-      "nebulosite_basse": 100.0,
-      "visibilite": 695.93
+      "type_precipitation": 0.0,
+      "nebulosite_basse": 99.0,
+      "visibilite": 469.43
     },
     "le_caylar": {
       "latitude": 43.864,
       "longitude": 3.318,
-      "type_precipitation": 201.0,
+      "type_precipitation": 1.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 211.43
+      "visibilite": 272.43
     },
     "lodeve": {
       "latitude": 43.731,
       "longitude": 3.32,
-      "type_precipitation": 201.0,
+      "type_precipitation": 1.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 15407.93
+      "visibilite": 15281.43
     },
     "clermont_herault": {
       "latitude": 43.627,
@@ -151,15 +151,15 @@
     "pezenas": {
       "latitude": 43.459,
       "longitude": 3.423,
-      "type_precipitation": 11.0,
-      "nebulosite_basse": 73.0,
+      "type_precipitation": 201.0,
+      "nebulosite_basse": 65.0,
       "visibilite": 19999.93
     },
     "beziers": {
       "latitude": 43.344,
       "longitude": 3.215,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 7.0,
+      "nebulosite_basse": 93.0,
       "visibilite": 19999.93
     }
   }
