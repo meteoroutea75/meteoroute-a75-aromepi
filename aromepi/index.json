@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-26T17:31:47Z",
+  "actualisation": "2026-12-26T17:41:02Z",
   "run": "2026-12-26T17:00:00Z",
-  "echeance": "2026-12-26T17:30:00Z",
+  "echeance": "2026-12-26T17:45:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -54,7 +54,7 @@
       "latitude": 45.033,
       "longitude": 3.095,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 0.0,
+      "nebulosite_basse": 0.5,
       "visibilite": 20000.11
     },
     "aire_lozere": {
