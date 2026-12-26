@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-26T05:01:46Z",
+  "actualisation": "2026-12-26T05:16:22Z",
   "run": "2026-12-26T04:00:00Z",
-  "echeance": "2026-12-26T05:00:00Z",
+  "echeance": "2026-12-26T05:15:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -13,35 +13,35 @@
       "longitude": 3.087,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 8488.67
+      "visibilite": 19256.67
     },
     "le_crest": {
       "latitude": 45.686,
       "longitude": 3.128,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 214.17
+      "visibilite": 233.17
     },
     "coudes": {
       "latitude": 45.615,
       "longitude": 3.207,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 214.17
+      "visibilite": 417.67
     },
     "issoire": {
       "latitude": 45.544,
       "longitude": 3.249,
       "type_precipitation": 0.0,
       "nebulosite_basse": 100.0,
-      "visibilite": 3543.67
+      "visibilite": 3482.17
     },
     "massiac": {
       "latitude": 45.252,
       "longitude": 3.197,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 71.5,
-      "visibilite": 648.67
+      "nebulosite_basse": 73.0,
+      "visibilite": 231.67
     },
     "col_fageole": {
       "latitude": 45.114,
@@ -54,8 +54,8 @@
       "latitude": 45.033,
       "longitude": 3.095,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 7.5,
-      "visibilite": 770.17
+      "nebulosite_basse": 15.0,
+      "visibilite": 457.67
     },
     "aire_lozere": {
       "latitude": 44.908,
