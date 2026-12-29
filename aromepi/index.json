@@ -3,9 +3,9 @@
   "source": "Meteo-France AROME PI",
   "nature": "estimation_modele",
   "resolution": "0.01 degre",
-  "actualisation": "2026-12-29T16:31:45Z",
+  "actualisation": "2026-12-29T16:46:21Z",
   "run": "2026-12-29T16:00:00Z",
-  "echeance": "2026-12-29T16:30:00Z",
+  "echeance": "2026-12-29T16:45:00Z",
   "nombre_secteurs": 22,
   "secteurs": {
     "clermont_ferrand": {
@@ -26,21 +26,21 @@
       "latitude": 45.615,
       "longitude": 3.207,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 57.0,
+      "nebulosite_basse": 81.0,
       "visibilite": 19999.94
     },
     "issoire": {
       "latitude": 45.544,
       "longitude": 3.249,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 93.0,
+      "nebulosite_basse": 76.5,
       "visibilite": 19999.94
     },
     "massiac": {
       "latitude": 45.252,
       "longitude": 3.197,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 74.5,
+      "nebulosite_basse": 64.0,
       "visibilite": 19999.94
     },
     "col_fageole": {
@@ -61,7 +61,7 @@
       "latitude": 44.908,
       "longitude": 3.245,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 0.0,
+      "nebulosite_basse": 0.5,
       "visibilite": 19999.94
     },
     "saint_chely": {
@@ -75,7 +75,7 @@
       "latitude": 44.69,
       "longitude": 3.25,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 55.5,
+      "nebulosite_basse": 23.5,
       "visibilite": 19999.94
     },
     "le_buisson": {
@@ -96,35 +96,35 @@
       "latitude": 44.432,
       "longitude": 3.215,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 0.5,
+      "nebulosite_basse": 0.0,
       "visibilite": 19999.94
     },
     "severac": {
       "latitude": 44.321,
       "longitude": 3.071,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 84.0,
+      "nebulosite_basse": 86.0,
       "visibilite": 19999.94
     },
     "col_engayresque": {
       "latitude": 44.22,
       "longitude": 3.065,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 4.0,
+      "nebulosite_basse": 4.5,
       "visibilite": 19999.94
     },
     "millau": {
       "latitude": 44.1,
       "longitude": 3.078,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 81.5,
+      "nebulosite_basse": 78.0,
       "visibilite": 19999.94
     },
     "la_cavalerie": {
       "latitude": 44.008,
       "longitude": 3.159,
       "type_precipitation": 0.0,
-      "nebulosite_basse": 10.0,
+      "nebulosite_basse": 23.0,
       "visibilite": 19999.94
     },
     "le_caylar": {
